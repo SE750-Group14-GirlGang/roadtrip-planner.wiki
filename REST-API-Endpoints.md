@@ -1,1 +1,2 @@
-## /api/roadtrip
+## `/api/roadtrip`
+### GET
