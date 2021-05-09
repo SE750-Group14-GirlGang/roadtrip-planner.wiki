@@ -5,5 +5,5 @@ PRs should NOT be merged until the checks are green. Warnings should be discusse
 This runs `npm run lint` on the backend and frontend
 
 ## Tests
-This run `npm test` on the backend and frontend
+This runs `npm test` on the backend and frontend
 
