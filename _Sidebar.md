@@ -14,7 +14,8 @@ Table of Contents
 - [Authentication](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Authentication)
 
 ## Design
-- [Design](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Design)
+- [Stylesheet](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Design)
+- [Design Iterations](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Design)
 
 ## Project Management
 - [Timeline](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Timeline)
