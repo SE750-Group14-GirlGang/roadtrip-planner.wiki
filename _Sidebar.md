@@ -26,5 +26,5 @@
 - [Design Iterations](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Design-Iterations)
 
 ## Project Management
-- [Timeline](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Timeline)
+- [Project Sprint Timeline](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Project-Sprint-Timeline)
 - [Meeting Minutes](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Meeting-Minutes)
