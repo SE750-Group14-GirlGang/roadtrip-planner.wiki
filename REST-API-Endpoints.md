@@ -27,7 +27,7 @@
 ## `/api/roadtrip`
 ## GET
 **Description**  
-Returns all roadtrips
+Returns all roadtrips that the user identified by the authorization token is organising and attending
 
 **Request**  
 * Headers: `{ Authorization: 'Bearer <user authorization token>' }`
@@ -39,11 +39,11 @@ Returns all roadtrips
 * `500` Internal Server Error
 
 **Success Response**  
-* Body: Array of JSON roadtrip objects
+* Body: JSON object with the following format: `{ roadTripsOrganising: [...], roadTripsAttending: [...] }`
 
 ## POST
 **Description**  
-Create a new roadtrip
+Create a new roadtrip, with the organiser being the user identified by the authorization token
 
 **Request**  
 * Headers: `{ Authorization: 'Bearer <user authorization token>' }`
