@@ -1,5 +1,7 @@
 # Table of Contents
 
+- [High Level Overview](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/High-Level-Overview)
+
 ## Workflow
 - [Issues and PRs](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Issues-and-PRs)
 - [Issues Templates](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Issues-Templates)
