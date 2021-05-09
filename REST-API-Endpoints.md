@@ -1,3 +1,27 @@
+# Summary
+* `/api/roadtrip`
+    * GET, POST
+* `/api/roadtrip/:id`
+    * GET
+* `/api/roadtrip/:id/attendees`
+    * GET, PATCH
+* `/api/roadtrip/:id/emergencydetails`
+    * GET, POST
+* `/api/roadtrip/:id/emergencydetails/user`
+    * GET, PUT
+* `/api/roadtrip/:id/map`
+    * GET, POST
+* `/api/roadtrip/:id/packeditems/user`
+    * GET, PUT
+* `/api/roadtrip/:id/packinglist`
+    * GET, PUT
+* `/api/roadtrip/:id/spotify`
+    * GET, PUT
+* `/api/roadtrip/:roadTripId/itinerary/days/:dayId/events`
+    * PATCH
+
+# Docs
+
 ## `/api/roadtrip`
 ## GET
 **Description**  
