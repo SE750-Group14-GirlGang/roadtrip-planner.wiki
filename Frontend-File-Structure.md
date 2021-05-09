@@ -1,5 +1,4 @@
 ## React File Structure Convention
-Generally:
 ```
 MyComponent/
 |--- SubComponent/
