@@ -2,7 +2,7 @@
 * MERN
 * Auth0 for authentication
 * Cypress frontend testing
-* Jest + MongoMemoryServer backend testing
+* Jest + MongoMemoryServer + express backend testing
 * Spotify API
 * Mapbox API
 
