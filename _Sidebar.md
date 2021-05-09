@@ -1,5 +1,9 @@
 # Table of Contents
 
+## Workflow
+- [Issues and PRs](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Issues-and-PRs)
+- [GitHub Actions](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Github-Actions)
+
 ## Frontend
 - [File structure](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Frontend-File-Structure)
 - [External APIs](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Frontend-External-APIs)
