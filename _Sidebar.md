@@ -1,4 +1,4 @@
-#Table of Contents
+# Table of Contents
 
 ## Frontend
 - [File structure](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Frontend-File-Structure)
