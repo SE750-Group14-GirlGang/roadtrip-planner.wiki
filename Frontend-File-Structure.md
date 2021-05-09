@@ -1,16 +1,16 @@
-## File Structure Convention Followed
+## File Structure Convention
 Generally:
 ```
 MyComponent/
 |--- SubComponent/
-|--- --- MySubComponent.jsx
-|--- --- MySubComponent.module.css
-|--- --- MySubComponent.styles.js
-|--- ...
-|--- MyComponent.js
+|    |--- MySubComponent.jsx
+|    |--- MySubComponent.module.css
+|    |--- MySubComponent.styles.js
+|    ...
+|--- MyComponent.jss
 |--- MyComponent.module.css
 ```
-Top level components should only import SubComponents from one directory below. Subcomponents should not import from Components above them in the hierarchy.
+Top level components should only import sub components from one directory below. Sub components should not import from components above them in a hierarchy.
 
 If a component is reused by multiple components, it can be moved to the `components/commons` folder.
 
