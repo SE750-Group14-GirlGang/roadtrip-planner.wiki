@@ -19,9 +19,6 @@ There were four optional flows to obtain authorization to Spotify. We decided on
 ### API Calls
 Many of the Spotify API calls were made with the help of [spotify-web-api-js](https://github.com/JMPerez/spotify-web-api-js).
 
-Installation:
-`npm install -S spotify-web-api-js`
-
 Example:
 ```
 const spotify = new SpotifyWebApi();
