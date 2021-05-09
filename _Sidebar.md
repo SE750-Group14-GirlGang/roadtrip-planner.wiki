@@ -2,6 +2,8 @@
 
 ## Workflow
 - [Issues and PRs](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Issues-and-PRs)
+- [Issues Templates](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Issues-Templates)
+- [Labels](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Labels)
 - [GitHub Actions](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Github-Actions)
 
 ## Frontend
