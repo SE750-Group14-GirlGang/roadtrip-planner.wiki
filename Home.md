@@ -18,3 +18,6 @@ An application designed to help with all aspects of roadtrip planning
 |  Denise Jarry   | djar428| [Denijar](https://github.com/Denijar)             |
 | Jenna Kumar | jkmu162| [Jennak21](https://github.com/Jennak21)       |
 | Laura Huijser  | lhui077 | [lhuijser](https://github.com/lhuijser)             |
+
+
+This is a project for SOFTENG 750. Associated with The University of Auckland.
