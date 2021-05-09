@@ -1,10 +1,21 @@
 Table of Contents
 
 ## Frontend
+- [File structure](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Frontend-File-Sructure)
+- [External APIs](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Frontend-External-APIs)
+- [Testing](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Frontend-Testing)
 
 ## Backend
 - [Database Schema](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Database-Schema)
 - [REST API Endpoints](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/REST-API-Endpoints)
+- [Testing](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Backend-Testing)
 
 ## Authentication
 - [Authentication](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Authentication)
+
+## Design
+- [Design](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Design)
+
+## Project Management
+- [Timeline](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Timeline)
+- [Meeting Minutes](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Meeting-Minutes)
