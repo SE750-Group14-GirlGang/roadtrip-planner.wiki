@@ -3,6 +3,8 @@
     * GET, POST
 * `/api/roadtrip/:id`
     * GET
+* `/api/roadtrip/:id/isUserOrganiser`
+    * GET
 * `/api/roadtrip/:id/attendees`
     * GET, PATCH
 * `/api/roadtrip/:id/emergencydetails`
