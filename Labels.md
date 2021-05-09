@@ -33,3 +33,8 @@ If the PR/issue is for making changes that aide development and won't have a use
 ### testing
 
 If the PR/issue is related to testing. If the PR is for an `enhancement` that also has some unit tests, this label is not needed.
+
+
+### submission
+
+If the PR/issue is related to submitting the assignment.
