@@ -10,19 +10,19 @@ src
 |--- utils
 index.js
 ```
-### App
+### `App`
 Contains top level App component used by index.js
-### auth
+### `auth`
 Functionality related to auth0 connectivity
-### components
+### `components`
 Contains all application components
-### contexts
+### `contexts`
 Context and ContextProviders
-### hooks
+### `hooks`
 Custom hooks. Axios call wrappers (`useGet`, `usePatch`, `usePost`, `usePut`)
-### pages
+### `pages`
 Application pages and routing
-### utils
+### `utils`
 Utility functions
 
 
