@@ -18,7 +18,13 @@
 * Create a new roadtrip with a name
 
 ## Roadtrip
-* Add attendees via their account email
+
+### Attendees
+* As a host
+    * Add an attendee via their account email
+* As any attendee
+    * See emails of other roadtrip attendees
+    * See who is the host
 
 ### Map
 * As a host: 
