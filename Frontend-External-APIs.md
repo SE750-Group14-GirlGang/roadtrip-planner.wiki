@@ -1,7 +1,10 @@
 ## Mapbox
 ### Aspects of Mapbox used
-There are many different tools and services that Mapbox provides, but for our project we decided to use the following:
-- 
+
+There are many different tools and services that Mapbox provides, but for our project, we decided to use the following:
+- Mapbox GL JS
+- Geocoder
+- Marker
 
 ## Spotify
 ### Authorization
