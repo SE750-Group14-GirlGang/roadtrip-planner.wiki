@@ -1,4 +1,4 @@
-## File Structure Convention
+## React File Structure Convention
 Generally:
 ```
 MyComponent/
