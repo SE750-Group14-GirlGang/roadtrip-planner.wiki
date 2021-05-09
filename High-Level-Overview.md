@@ -19,6 +19,7 @@
 
 ## Roadtrip
 * Add attendees via their account email
+
 ### Map
 * As a host: 
     * Add a destination for the roadtrip (Mapbox API)
