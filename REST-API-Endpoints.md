@@ -79,6 +79,25 @@ Returns the roadtrip with given `id`
 **Success Response**  
 * Body: JSON roadtrip object
 
+## `/api/roadtrip/:id/isUserOrganiser`
+## GET
+**Description**  
+Returns if the user identified by the authorization token is the organiser for the roadtrip with given `id`
+
+**Request**  
+* Headers: `{ Authorization: 'Bearer <user authorization token>' }`
+
+**Response Status**  
+* `200` OK
+* `401` Unauthorized  
+    * Body: `{ message: "No authorization token was found" }`
+* `404` Not found
+    * Body: `{ message: 'Roadtrip with this ID not found' }`
+* `500` Internal Server Error
+
+**Success Response**  
+* Body: `{ result: true/false }`
+
 ## `/api/roadtrip/:id/attendees`
 ## GET
 **Description**  
