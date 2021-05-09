@@ -1,7 +1,7 @@
 Table of Contents
 
 ## Frontend
-- [File structure](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Frontend-File-Sructure)
+- [File structure](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Frontend-File-Structure)
 - [External APIs](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Frontend-External-APIs)
 - [Testing](https://github.com/SE750-Group14-GirlGang/roadtrip-planner/wiki/Frontend-Testing)
 
