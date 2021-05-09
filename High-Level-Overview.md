@@ -43,11 +43,11 @@
 ### Emergency Details
 * As any attendee
     * Add or edit your own emergency detail information
-    * View the emergency detail information other other attendees
+    * View the emergency detail information of other attendees
 ### Packing list
 * As a host
     * Add items to the packing list
-* An any attendee
+* As any attendee
     * Check off items from the packing list (the user will only see items they have checked off)
 ### Spotify
 * Spotify Authorization (login with your personal Spotify account)
